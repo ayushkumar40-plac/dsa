@@ -6,8 +6,6 @@ public:
     reverse(num2.begin(),num2.end());
        int n=num1.length();
        int m=num2.length();
-       int product=1;
-       int carry=0;
        vector<int>v(n+m,0);
      for(int i=0;i<n;i++){
         for(int j=0;j<m;j++){
